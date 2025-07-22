@@ -27,11 +27,11 @@ Here are some of my notable projects that demonstrate my backend and DevOps skil
 
 | Project | Description |
 |---------|-------------|
-| 🔹 **[Pharmacy Management API](https://github.com/your-username/pharmacy-management-api)** | A RESTful Laravel API for managing pharmacy operations, including products, inventory, and reporting. |
-| 🔹 **[Gamified Learning Management System](https://github.com/your-username/lms-challenges-points)** | A gamified LMS that features a point-based system and challenges to enhance learner engagement. |
-| 🔹 **[Internal Chat System](https://github.com/your-username/internal-chat-api)** | Real-time messaging API that allows secure communication between pharmacies and suppliers. |
-| 🔹 **[Excel-like Data Import](https://github.com/your-username/laravel-excel-import)** | A system for importing bulk product data from Excel-like textareas, complete with validation and preview. |
-| 🔹 **[Advanced Reporting Dashboard](https://github.com/your-username/laravel-reporting-dashboard)** | A dashboard that generates custom reports with grouping and visualization capabilities. |
+| 🔹 **[Pharmacy Management API](https://github.com/mahmoodmohamad/pharmacy-management-api)** | A RESTful Laravel API for managing pharmacy operations, including products, inventory, and reporting. |
+| 🔹 **[Gamified Learning Management System](https://github.com/mahmoodmohamad/lms-challenges-points)** | A gamified LMS that features a point-based system and challenges to enhance learner engagement. |
+| 🔹 **[Internal Chat System](https://github.com/mahmoodmohamad/internal-chat-api)** | Real-time messaging API that allows secure communication between pharmacies and suppliers. |
+| 🔹 **[Excel-like Data Import](https://github.com/mahmoodmohamad/laravel-excel-import)** | A system for importing bulk product data from Excel-like textareas, complete with validation and preview. |
+| 🔹 **[Advanced Reporting Dashboard](https://github.com/ymahmoodmohamad/laravel-reporting-dashboard)** | A dashboard that generates custom reports with grouping and visualization capabilities. |
 
 > 💡 **Note**: Each of these projects is built with scalability, security, and maintainability in mind. Check them out to see how I approach solving complex backend challenges.
 
@@ -61,7 +61,7 @@ I’m always improving my skill set and exploring new technologies. Right now, I
 I’m always open to new opportunities, collaborations, or discussions. Feel free to reach out:
 
 - 💼 **[LinkedIn](https://www.linkedin.com/in/your-linkedin/)**
-- 📨 **Email**: `your.email@example.com`
+- 📨 **Email**: `mamod.mohamed@gmail.com`
 - 🌐 **Portfolio** (optional): [your-portfolio.com](https://your-portfolio.com)
 
 ---
