@@ -1,69 +1,116 @@
-# 👋 Welcome to My GitHub Profile!
+# 👋 Hi, I'm Ammar Mohamed
 
-I'm a **Backend Developer** with a focus on building **robust, scalable, and secure** applications. Specializing in **Laravel**, I craft efficient **RESTful APIs** and automate infrastructure using modern **DevOps** practices. My goal is to leverage clean code and the power of automation to deliver real-world solutions.
+**Backend Developer** specializing in **PHP & Laravel**, focused on designing scalable backend systems, translating complex business workflows into reliable software, and building maintainable enterprise applications.
 
----
+My experience spans **healthcare, library management, distribution platforms, and internal business systems** — covering backend architecture, workflow automation, API integrations, and database design.
 
-## 🔍 About Me
-
-As a passionate **Backend Developer**, I believe in the power of well-architected systems that scale effortlessly. I'm constantly exploring ways to improve not only my code but also the processes around it, with a strong interest in **DevOps** and **infrastructure automation**.
-
-- 🔧 **Technologies & Tools**:
-    - **Backend**: Laravel, PHP, RESTful APIs, MySQL, MVC, Eloquent ORM
-    - **DevOps**: Terraform, Ansible, CI/CD, Docker
-    - **Version Control**: Git, GitHub, GitLab
-    - **Authentication**: Laravel Passport, JWT
-
-- 🚀 **Development Philosophy**:
-    - **Code with purpose**: Always write code that solves the problem efficiently and sustainably.
-    - **Documentation is key**: Clear documentation and README files make collaboration and scaling easier.
-    - **Automate to improve**: From deployment to infrastructure, automating processes is the future of development.
+📫 [LinkedIn](https://www.linkedin.com/in/mahmoudmehidy/) · 🐙 [GitHub](https://github.com/mahmoodmohamad) · 📧 mamod.mohamed@gmail.com
 
 ---
 
-## 🌟 Featured Projects
+## 🚀 What I Do
 
-Here are some of my notable projects that demonstrate my backend and DevOps skills:
+I enjoy building backend systems that solve real business problems. My work typically involves:
 
-| Project | Description |
-|---------|-------------|
-| 🔹 **[Pharmacy Management API](https://github.com/mahmoodmohamad/pharmacy-management-api)** | A RESTful Laravel API for managing pharmacy operations, including products, inventory, and reporting. |
-| 🔹 **[Gamified Learning Management System](https://github.com/mahmoodmohamad/lms-challenges-points)** | A gamified LMS that features a point-based system and challenges to enhance learner engagement. |
-| 🔹 **[Internal Chat System](https://github.com/mahmoodmohamad/internal-chat-api)** | Real-time messaging API that allows secure communication between pharmacies and suppliers. |
-| 🔹 **[Excel-like Data Import](https://github.com/mahmoodmohamad/laravel-excel-import)** | A system for importing bulk product data from Excel-like textareas, complete with validation and preview. |
-| 🔹 **[Advanced Reporting Dashboard](https://github.com/ymahmoodmohamad/laravel-reporting-dashboard)** | A dashboard that generates custom reports with grouping and visualization capabilities. |
-
-> 💡 **Note**: Each of these projects is built with scalability, security, and maintainability in mind. Check them out to see how I approach solving complex backend challenges.
-
----
-
-## 📚 Currently Learning
-
-I’m always improving my skill set and exploring new technologies. Right now, I'm focused on:
-
-- 🔄 **Ansible**: Mastering Infrastructure as Code (IaC) for automating server management and configurations.
-- 🏗️ **Terraform**: Delving deeper into cloud infrastructure automation across multiple providers.
-- 🧑‍💻 **CI/CD Pipelines**: Fine-tuning my knowledge of continuous integration and delivery using GitHub Actions and GitLab CI.
-- 📦 **Docker & Kubernetes**: Expanding my understanding of containerization and orchestration for scalable app deployments.
+- Designing scalable backend architectures
+- Building RESTful APIs
+- Modeling complex business workflows
+- Database design and optimization
+- Third-party API integrations
+- Authentication & authorization
+- Payment gateway integrations
+- Backend performance optimization
+- Production issue investigation and debugging
 
 ---
 
-## 📊 GitHub Stats
+## 🏗 Core Expertise
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=your-username&show_icons=true&count_private=true&theme=dark&hide_title=true" alt="GitHub Stats" />
-</p>
+**Backend Development**
+`PHP` · `Laravel` · `RESTful APIs` · `MVC Architecture` · `Eloquent ORM` · `Authentication & Authorization` · `Business Logic Implementation`
+
+**Database Engineering**
+`MySQL` · `Database Design` · `Schema Design` · `SQL Optimization` · `Indexing` · `Transactions` · `Data Modeling`
+
+**Enterprise Systems**
+`Workflow Design` · `ERP-style Business Processes` · `Inventory Management` · `Role-Based Access Control` · `CRM Migration` · `Audit Logging`
+
+**Integrations**
+`Payment Gateway Integration` · `OTP Authentication` · `REST APIs` · `SRU APIs` · `Third-Party System Integration`
+
+**Tools**
+`Git` · `Linux` · `Docker (Familiar)` · `Redis (Familiar)` · `Composer` · `Postman`
 
 ---
 
-## 📬 Get in Touch
+## 💼 Projects
 
-I’m always open to new opportunities, collaborations, or discussions. Feel free to reach out:
+### 📚 Institutional Library Portal
+Enterprise portal integrated with **Koha ILS** using REST and SRU APIs.
+- Catalog search & metadata retrieval
+- Circulation workflows & member management
+- OTP authentication & role-based access control
+- Service request ticketing, favorites, ratings, search history
 
-- 💼 **[LinkedIn](https://www.linkedin.com/in/your-linkedin/)**
-- 📨 **Email**: `mamod.mohamed@gmail.com`
-- 🌐 **Portfolio** (optional): [your-portfolio.com](https://your-portfolio.com)
+### 🏥 Clinic Management System
+Complete backend built from scratch for real-world clinic operations.
+- Patient registration & appointment management
+- Billing, laboratory workflow, diagnostic operations
+- Business logic translated directly from clinical workflows
+
+### 💊 B2B Pharmacy Distribution Platform
+Enterprise distribution platform implementing complex business rules.
+- Geo-based warehouse coverage logic
+- Supplier policy enforcement & order validation
+- Integer-based financial calculations for accurate pricing & discounts
+
+### 📖 Library Acquisition & Inventory Management
+Backend system covering the full acquisition lifecycle.
+- Vendor management & budget allocation
+- Purchasing workflow & shelf-level inventory tracking
+- Audit logging & a financial recalculation engine that preserves discount ratios on quantity changes
 
 ---
 
-Thank you for visiting my GitHub profile. Let’s connect and collaborate on exciting backend and DevOps projects!
+## 🧠 Engineering Interests
+
+Currently expanding my knowledge in:
+
+`System Design` · `Clean Architecture` · `Performance Engineering` · `Redis & Queue Systems` · `Docker` · `Infrastructure Automation` · `Terraform` · `Ansible` · `CI/CD`
+
+---
+
+## 💡 Engineering Philosophy
+
+I believe backend development is more than writing APIs. Good software should:
+
+- Solve business problems clearly
+- Be easy to maintain
+- Scale as requirements grow
+- Keep business rules explicit
+- Prioritize readability over cleverness
+- Be designed with long-term evolution in mind
+
+---
+
+## 📊 GitHub
+
+Here you'll find projects focused on:
+
+- Enterprise Laravel applications
+- Backend architecture
+- API development
+- Business workflow systems
+- Database design
+- Integration projects
+- Clean code practices
+
+---
+
+## 📫 Connect
+
+Always interested in collaborating on backend systems, enterprise applications, and open-source projects.
+
+- 📧 Email: [mamod.mohamed@gmail.com](mailto:mamod.mohamed@gmail.com)
+- 💼 LinkedIn: [mahmoudmehidy](https://www.linkedin.com/in/mahmoudmehidy/)
+- 🐙 GitHub: [mahmoodmohamad](https://github.com/mahmoodmohamad)
