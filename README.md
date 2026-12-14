@@ -45,6 +45,8 @@ I enjoy building backend systems that solve real business problems. My work typi
 
 ## 💼 Projects
 
+_Client and employer work; the source is not public._
+
 ### 📚 Institutional Library Portal
 Enterprise portal integrated with **Koha ILS** using REST and SRU APIs.
 - Catalog search & metadata retrieval
@@ -93,17 +95,17 @@ I believe backend development is more than writing APIs. Good software should:
 
 ---
 
-## 📊 GitHub
+## 🔗 Featured Repositories
 
-Here you'll find projects focused on:
+Selected projects with public code:
 
-- Enterprise Laravel applications
-- Backend architecture
-- API development
-- Business workflow systems
-- Database design
-- Integration projects
-- Clean code practices
+- **[healthcare-appointment-system](https://github.com/mahmoodmohamad/healthcare-appointment-system)** — Laravel · MySQL · REST API. Role-based clinic platform for patients, doctors, secretaries and admins, with diagnoses, prescriptions and an API.
+- **[inventory-pos](https://github.com/mahmoodmohamad/inventory-pos)** — Laravel · Livewire · MySQL. Point-of-sale with products, sales, stock movements and per-shop storefronts.
+- **[library-management-system](https://github.com/mahmoodmohamad/library-management-system)** — Laravel 12 · MySQL. Public catalogue, membership applications, borrow/return with fines, reservation queue and role-based admin.
+- **[schedule_app](https://github.com/mahmoodmohamad/schedule_app)** — Laravel · Vue 3 · Sanctum. Content scheduling workspace with platform destinations, a daily cap and an upcoming-posts calendar.
+- **[shortlinks](https://github.com/mahmoodmohamad/shortlinks)** — Laravel · Inertia/Vue. URL shortener with short codes and click counts.
+
+More on my [repositories page](https://github.com/mahmoodmohamad?tab=repositories).
 
 ---
 
