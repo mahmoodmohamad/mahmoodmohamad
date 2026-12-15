@@ -99,12 +99,13 @@ I believe backend development is more than writing APIs. Good software should:
 
 Selected projects with public code:
 
+- **[daftar](https://github.com/mahmoodmohamad/daftar)** — Laravel · PWA · Sanctum. A personal notebook in one app: expenses and budget, household requests, notes, reminders, books, video ideas, job applications, habits and subscriptions. Arabic RTL, 98 tests.
+- **[souq](https://github.com/mahmoodmohamad/souq)** — Laravel · E-commerce · Sanctum. A storefront with per-variant stock, cart, coupons, shipping and VAT, orders with a status history, an admin panel and an API. 52 tests.
 - **[healthcare-appointment-system](https://github.com/mahmoodmohamad/healthcare-appointment-system)** — Laravel · MySQL · REST API. Role-based clinic platform for patients, doctors, secretaries and admins, with diagnoses, prescriptions and an API.
-- **[inventory-pos](https://github.com/mahmoodmohamad/inventory-pos)** — Laravel · Livewire · MySQL. Point-of-sale with products, sales, stock movements and per-shop storefronts.
 - **[library-management-system](https://github.com/mahmoodmohamad/library-management-system)** — Laravel 12 · MySQL. Public catalogue, membership applications, borrow/return with fines, reservation queue and role-based admin.
+- **[inventory-pos](https://github.com/mahmoodmohamad/inventory-pos)** — Laravel · Livewire · MySQL. Point-of-sale with products, sales, stock movements and per-shop storefronts.
 - **[schedule_app](https://github.com/mahmoodmohamad/schedule_app)** — Laravel · Vue 3 · Sanctum. Content scheduling workspace with platform destinations, a daily cap and an upcoming-posts calendar.
 - **[shortlinks](https://github.com/mahmoodmohamad/shortlinks)** — Laravel · Inertia/Vue. URL shortener with short codes and click counts.
-
 More on my [repositories page](https://github.com/mahmoodmohamad?tab=repositories).
 
 ---
